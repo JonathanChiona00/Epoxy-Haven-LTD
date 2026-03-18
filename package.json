@@ -1,0 +1,9 @@
+{
+    "name": "epoxy-haven-root",
+    "version": "1.0.0",
+    "scripts": {
+        "start": "npm start --prefix epoxyhaveninteriors",
+        "build": "npm run build --prefix epoxyhaveninteriors",
+        "test": "npm test --prefix epoxyhaveninteriors"
+    }
+}
