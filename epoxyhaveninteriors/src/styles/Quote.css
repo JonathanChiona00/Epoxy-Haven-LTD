@@ -1,0 +1,157 @@
+.quote-section {
+    padding: 120px 5%;
+    display: flex;
+    justify-content: center;
+}
+
+.quote-container {
+    max-width: 900px;
+    width: 100%;
+    padding: 60px;
+    text-align: center;
+}
+
+.quote-container h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    font-weight: 900;
+}
+
+.quote-desc {
+    color: var(--text-gray);
+    margin-bottom: 50px;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+}
+
+.time-stamp-display {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 0 auto 60px;
+    padding: 20px 40px;
+    border-radius: 16px;
+    width: max-content;
+    background: rgba(0, 242, 255, 0.05);
+}
+
+.stamp-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.quote-customer-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 0 auto 40px;
+    padding: 25px;
+    border-radius: 16px;
+    max-width: 600px;
+}
+
+.customer-input,
+.customer-textarea {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--glass-border);
+    border-radius: 12px;
+    padding: 15px;
+    color: white;
+    font-family: inherit;
+    font-size: 0.95rem;
+    outline: none;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.customer-textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.customer-input:focus,
+.customer-textarea:focus {
+    border-color: var(--neon-teal);
+    box-shadow: var(--neon-glow);
+    background: rgba(0, 242, 255, 0.05);
+}
+
+.customer-input::placeholder,
+.customer-textarea::placeholder {
+    color: var(--text-gray);
+}
+
+.quote-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.quote-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--glass-border);
+    border-radius: 18px;
+    transition: all 0.4s;
+    text-align: left;
+    cursor: pointer;
+    color: #fff;
+}
+
+.quote-card:hover {
+    background: rgba(0, 242, 255, 0.1);
+    border-color: var(--neon-teal);
+    box-shadow: var(--neon-glow);
+}
+
+.quote-card.gmail .icon-wrapper {
+    background: rgba(234, 67, 53, 0.1);
+    color: #ea4335;
+    padding: 18px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(234, 67, 53, 0.2);
+}
+
+.quote-card.whatsapp .icon-wrapper {
+    background: rgba(37, 211, 102, 0.1);
+    color: #25d366;
+    padding: 18px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(37, 211, 102, 0.2);
+}
+
+.card-text h3 {
+    font-size: 1.3rem;
+    margin-bottom: 6px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.card-text p {
+    font-size: 0.95rem;
+    color: var(--text-gray);
+    font-weight: 500;
+}
+
+@media (max-width: 768px) {
+    .quote-options {
+        grid-template-columns: 1fr;
+    }
+
+    .quote-container {
+        padding: 40px 20px;
+    }
+
+    .time-stamp-display {
+        gap: 20px;
+        padding: 15px 25px;
+        font-size: 0.8rem;
+    }
+}

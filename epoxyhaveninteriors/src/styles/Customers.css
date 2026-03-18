@@ -1,0 +1,59 @@
+.customers-section {
+    padding: 80px 0;
+    background: transparent;
+    overflow: hidden;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.customers-marquee {
+    display: flex;
+    width: 100%;
+}
+
+.marquee-content {
+    display: flex;
+    gap: 30px;
+    animation: scroll 30s linear infinite;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.customer-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 30px;
+    min-width: 250px;
+    justify-content: center;
+}
+
+.customer-logo {
+    font-size: 2rem;
+}
+
+.customer-name {
+    font-weight: 600;
+    color: var(--text-gray);
+    white-space: nowrap;
+}
+
+.customer-card:hover {
+    border-color: var(--neon-teal);
+    box-shadow: var(--neon-glow);
+}
+
+.customer-card:hover .customer-name {
+    color: var(--neon-teal);
+}
