@@ -5,6 +5,7 @@ import Hero from './components/Hero';
 import Shop from './components/Shop';
 import QuickLinks from './components/QuickLinks';
 import Quote from './components/Quote';
+import Testimonials from './components/Testimonials';
 
 function App() {
   const videoRef = useRef(null);
@@ -39,6 +40,7 @@ function App() {
         <Hero />
         <QuickLinks />
         <Shop />
+        <Testimonials />
         <Quote />
       </main>
       <footer style={{
